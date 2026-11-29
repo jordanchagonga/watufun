@@ -1,0 +1,13 @@
+node_modules
+dist
+server/.env
+server/data/highscores.json
+*.tmp
+.env
+tools/sound/.cache/
+
+# Local only: design tool caches, old score backup, third-party film clip
+.impeccable/
+server/data/highscores.old-scale-*.json
+reference/leaderboard.mp4
+__pycache__/

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "geo-001",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the capital city of Tanzania?",
+    "choices": [
+      "Dar es Salaam",
+      "Dodoma",
+      "Arusha",
+      "Mwanza"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "geo-002",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the highest mountain in Africa?",
+    "choices": [
+      "Mount Kenya",
+      "Mount Kilimanjaro",
+      "Mount Meru",
+      "Mount Elgon"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "geo-003",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which is the largest ocean on Earth?",
+    "choices": [
+      "Atlantic",
+      "Indian",
+      "Arctic",
+      "Pacific"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "geo-004",
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "On which continent is Egypt?",
+    "choices": [
+      "Asia",
+      "Europe",
+      "Africa",
+      "Australia"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "geo-005",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the largest lake in Africa?",
+    "choices": [
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Victoria",
+      "Lake Turkana"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "geo-006",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which river flows through Cairo?",
+    "choices": [
+      "Congo",
+      "Niger",
+      "Zambezi",
+      "Nile"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "geo-007",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Zanzibar lies in which ocean?",
+    "choices": [
+      "Indian Ocean",
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Southern Ocean"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "geo-008",
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which African country has the largest population?",
+    "choices": [
+      "Egypt",
+      "Ethiopia",
+      "Nigeria",
+      "DR Congo"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "geo-009",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the deepest lake in Africa?",
+    "choices": [
+      "Lake Victoria",
+      "Lake Tanganyika",
+      "Lake Chad",
+      "Lake Kivu"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "geo-010",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the capital of Burkina Faso?",
+    "choices": [
+      "Bamako",
+      "Niamey",
+      "Ouagadougou",
+      "Lomé"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "geo-011",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which country is completely surrounded by South Africa?",
+    "choices": [
+      "Eswatini",
+      "Botswana",
+      "Lesotho",
+      "Namibia"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "geo-012",
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the name of the highest peak on Mount Kilimanjaro?",
+    "choices": [
+      "Uhuru Peak",
+      "Batian",
+      "Gilman's Point",
+      "Mawenzi"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sci-001",
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "What is the chemical formula for water?",
+    "choices": [
+      "CO2",
+      "H2O",
+      "O2",
+      "NaCl"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sci-002",
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "Which planet is known as the Red Planet?",
+    "choices": [
+      "Venus",
+      "Jupiter",
+      "Mars",
+      "Saturn"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sci-003",
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "How many legs does a spider have?",
+    "choices": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sci-004",
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "Which gas do plants take in from the air to make food?",
+    "choices": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Helium"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sci-005",
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "What is the hardest natural substance?",
+    "choices": [
+      "Gold",
+      "Iron",
+      "Quartz",
+      "Diamond"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sci-006",
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "What is the chemical symbol for gold?",
+    "choices": [
+      "Go",
+      "Gd",
+      "Au",
+      "Ag"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sci-007",
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "What is the largest planet in our solar system?",
+    "choices": [
+      "Saturn",
+      "Jupiter",
+      "Neptune",
+      "Earth"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sci-008",
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "How many bones are in the adult human body?",
+    "choices": [
+      "186",
+      "206",
+      "226",
+      "256"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sci-009",
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "Roughly how fast does light travel in a vacuum?",
+    "choices": [
+      "3,000 km/s",
+      "30,000 km/s",
+      "300,000 km/s",
+      "3,000,000 km/s"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sci-010",
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "Which gas makes up most of Earth's atmosphere?",
+    "choices": [
+      "Oxygen",
+      "Nitrogen",
+      "Argon",
+      "Carbon dioxide"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sci-011",
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "What is the atomic number of carbon?",
+    "choices": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sci-012",
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "Which planet has the shortest day?",
+    "choices": [
+      "Mercury",
+      "Earth",
+      "Jupiter",
+      "Neptune"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "spo-001",
+    "category": "Sports",
+    "difficulty": "easy",
+    "question": "How many players does a football (soccer) team have on the pitch?",
+    "choices": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "spo-002",
+    "category": "Sports",
+    "difficulty": "easy",
+    "question": "In which sport would you see a slam dunk?",
+    "choices": [
+      "Volleyball",
+      "Basketball",
+      "Netball",
+      "Tennis"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "spo-003",
+    "category": "Sports",
+    "difficulty": "easy",
+    "question": "How many rings are on the Olympic flag?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "spo-004",
+    "category": "Sports",
+    "difficulty": "easy",
+    "question": "In football, which card means a player is sent off?",
+    "choices": [
+      "Yellow",
+      "Green",
+      "Blue",
+      "Red"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "spo-005",
+    "category": "Sports",
+    "difficulty": "medium",
+    "question": "Which country hosted the 2010 FIFA World Cup?",
+    "choices": [
+      "Brazil",
+      "Germany",
+      "South Africa",
+      "Nigeria"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "spo-006",
+    "category": "Sports",
+    "difficulty": "medium",
+    "question": "How long is a marathon?",
+    "choices": [
+      "21.1 km",
+      "26.2 km",
+      "40 km",
+      "42.195 km"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "spo-007",
+    "category": "Sports",
+    "difficulty": "medium",
+    "question": "Which country won the 2022 FIFA World Cup?",
+    "choices": [
+      "France",
+      "Argentina",
+      "Brazil",
+      "Croatia"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "spo-008",
+    "category": "Sports",
+    "difficulty": "medium",
+    "question": "How many players per team are on a volleyball court?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "spo-009",
+    "category": "Sports",
+    "difficulty": "hard",
+    "question": "Marathon great Eliud Kipchoge represents which country?",
+    "choices": [
+      "Ethiopia",
+      "Uganda",
+      "Kenya",
+      "Tanzania"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "spo-010",
+    "category": "Sports",
+    "difficulty": "hard",
+    "question": "Which country won the first Africa Cup of Nations in 1957?",
+    "choices": [
+      "Ghana",
+      "Egypt",
+      "Ethiopia",
+      "Sudan"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "spo-011",
+    "category": "Sports",
+    "difficulty": "hard",
+    "question": "In cricket, how many legal balls make up an over?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "spo-012",
+    "category": "Sports",
+    "difficulty": "hard",
+    "question": "Filbert Bayi set a 1500m world record in 1974 running for which country?",
+    "choices": [
+      "Kenya",
+      "Tanzania",
+      "Uganda",
+      "Ethiopia"
+    ],
+    "answer": 1
+  },
+  {
+    "type": "hottake",
+    "id": "ht-001",
+    "category": "Dating",
+    "question": "A boy should pay for the first date.",
+    "choices": [
+      "No, he shouldn't",
+      "Yes, he should",
+      "Uhhh, that's bare minimum"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-002",
+    "category": "Dating",
+    "question": "Replying to a text after 3 hours is rude.",
+    "choices": [
+      "Yes, very rude",
+      "No, people are busy",
+      "Depends who it is"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-003",
+    "category": "Dating",
+    "question": "It's fine to check your partner's phone.",
+    "choices": [
+      "Never okay",
+      "Only if you're suspicious",
+      "If they have nothing to hide…"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-004",
+    "category": "Food",
+    "question": "Pilau is better than biryani.",
+    "choices": [
+      "Pilau, no debate",
+      "Biryani wins",
+      "They're the same food, relax"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-005",
+    "category": "Food",
+    "question": "Chips mayai counts as a proper meal.",
+    "choices": [
+      "Absolutely",
+      "It's a snack",
+      "It's a lifestyle"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-006",
+    "category": "Food",
+    "question": "Pineapple belongs on pizza.",
+    "choices": [
+      "Yes, it's delicious",
+      "No, never",
+      "Only if someone else pays"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-007",
+    "category": "Money",
+    "question": "You should split the bill with friends exactly.",
+    "choices": [
+      "Yes, to the last shilling",
+      "Just split it evenly",
+      "Whoever invited pays"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-008",
+    "category": "Money",
+    "question": "Lending money to family is a bad idea.",
+    "choices": [
+      "Yes, you won't see it again",
+      "No, family helps family",
+      "Only what you can lose"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-009",
+    "category": "Life",
+    "question": "Arriving 30 minutes late is still on time.",
+    "choices": [
+      "No, late is late",
+      "Yes, that's African time",
+      "Depends on the event"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-010",
+    "category": "Life",
+    "question": "Voice notes are better than texts.",
+    "choices": [
+      "Voice notes, always",
+      "Texts, please",
+      "Nobody has time for 4-minute voice notes"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-011",
+    "category": "Life",
+    "question": "Weekends should start on Friday at noon.",
+    "choices": [
+      "Yes, make it law",
+      "No, work is work",
+      "Thursday at noon, actually"
+    ]
+  },
+  {
+    "type": "hottake",
+    "id": "ht-012",
+    "category": "Phones",
+    "question": "Leaving your phone on loud in public is fine.",
+    "choices": [
+      "Fine",
+      "Rude",
+      "Only for ringtones that slap"
+    ]
+  }
+]

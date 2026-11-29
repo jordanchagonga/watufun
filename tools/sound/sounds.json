@@ -1,0 +1,387 @@
+{
+ "intro": {
+  "file": "sounds/intro.mp3",
+  "where": "screen",
+  "purpose": "First question: synth build, then the title hit (layered).",
+  "seconds": 5.39,
+  "kb": 53.2,
+  "lufs_max": -12.0,
+  "layered": true,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 671306,
+    "name": "Cinematic Hit Bass (title)",
+    "creator": "xkeril",
+    "url": "https://freesound.org/people/xkeril/sounds/671306/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false
+   },
+   {
+    "type": "code",
+    "design": "intro_b",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "question": {
+  "file": "sounds/question.mp3",
+  "where": "screen",
+  "purpose": "Each later question.",
+  "seconds": 1.89,
+  "kb": 19.0,
+  "lufs_max": -16.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "question_a",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "tick": {
+  "file": "sounds/tick.mp3",
+  "where": "screen",
+  "purpose": "Last 5 seconds, at 5, 4, 3, 2.",
+  "seconds": 0.17,
+  "kb": 2.4,
+  "lufs_max": -21.9,
+  "layered": false,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 361783,
+    "name": "Wall clock snippet 01",
+    "creator": "cabled_mess",
+    "url": "https://freesound.org/people/cabled_mess/sounds/361783/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false
+   }
+  ]
+ },
+ "tickfinal": {
+  "file": "sounds/tickfinal.mp3",
+  "where": "screen",
+  "purpose": "The tick at 1.",
+  "seconds": 0.7,
+  "kb": 7.5,
+  "lufs_max": -15.2,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "tickfinal_c",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "finalpulse": {
+  "file": "sounds/finalpulse.mp3",
+  "where": "screen",
+  "purpose": "Heartbeat under the last 5 seconds; stops when answers close.",
+  "seconds": 4.7,
+  "kb": 46.4,
+  "lufs_max": -22.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 879917,
+    "name": "Heartbeat, tense",
+    "creator": "WoodBetweenStudio",
+    "url": "https://freesound.org/people/WoodBetweenStudio/sounds/879917/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit_required": true
+   }
+  ]
+ },
+ "lockin": {
+  "file": "sounds/lockin.mp3",
+  "where": "phone",
+  "purpose": "You tap an answer (layered click).",
+  "seconds": 0.09,
+  "kb": 1.4,
+  "lufs_max": -22.7,
+  "layered": true,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 321083,
+    "name": "Wooden Click",
+    "creator": "BenjaminNelan",
+    "url": "https://freesound.org/people/BenjaminNelan/sounds/321083/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false
+   },
+   {
+    "type": "code",
+    "design": "lockin_b",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "timeup": {
+  "file": "sounds/timeup.mp3",
+  "where": "screen",
+  "purpose": "Time's up.",
+  "seconds": 1.18,
+  "kb": 12.2,
+  "lufs_max": -15.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "timeup_a",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "allin": {
+  "file": "sounds/allin.mp3",
+  "where": "screen",
+  "purpose": "Everyone answered early.",
+  "seconds": 1.7,
+  "kb": 17.2,
+  "lufs_max": -16.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "allin_a",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "reveal": {
+  "file": "sounds/reveal.mp3",
+  "where": "screen",
+  "purpose": "The right answer turns over (layered impact).",
+  "seconds": 2.87,
+  "kb": 28.6,
+  "lufs_max": -11.6,
+  "layered": true,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 377303,
+    "name": "Deep Cinematic Impact",
+    "creator": "MeijstroAudio",
+    "url": "https://freesound.org/people/MeijstroAudio/sounds/377303/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit_required": true
+   },
+   {
+    "type": "code",
+    "design": "reveal_b",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "correct": {
+  "file": "sounds/correct.mp3",
+  "where": "phone",
+  "purpose": "You got it right.",
+  "seconds": 1.26,
+  "kb": 12.9,
+  "lufs_max": -14.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 109662,
+    "name": "success.wav",
+    "creator": "grunz",
+    "url": "https://freesound.org/people/grunz/sounds/109662/",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "credit_required": true
+   }
+  ]
+ },
+ "wrong": {
+  "file": "sounds/wrong.mp3",
+  "where": "phone",
+  "purpose": "Wrong or no answer: soft and dark, never a buzzer.",
+  "seconds": 1.12,
+  "kb": 11.5,
+  "lufs_max": -17.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "wrong_a",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "overtake": {
+  "file": "sounds/overtake.mp3",
+  "where": "phone",
+  "purpose": "You moved up the standings.",
+  "seconds": 1.89,
+  "kb": 19.0,
+  "lufs_max": -16.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "overtake_b",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "transition": {
+  "file": "sounds/transition.mp3",
+  "where": "screen",
+  "purpose": "Into the standings between questions (layered).",
+  "seconds": 1.44,
+  "kb": 14.8,
+  "lufs_max": -19.0,
+  "layered": true,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 812681,
+    "name": "Sound Design Elements Whoosh SFX 044",
+    "creator": "AudioPapkin",
+    "url": "https://freesound.org/people/AudioPapkin/sounds/812681/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false
+   },
+   {
+    "type": "code",
+    "design": "whoosh_a",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "leaderboard": {
+  "file": "sounds/leaderboard.mp3",
+  "where": "screen",
+  "purpose": "Final standings appear.",
+  "seconds": 3.5,
+  "kb": 34.7,
+  "lufs_max": -13.2,
+  "layered": false,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 578382,
+    "name": "Shock Stab 12",
+    "creator": "nomiqbomi",
+    "url": "https://freesound.org/people/nomiqbomi/sounds/578382/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false
+   }
+  ]
+ },
+ "join": {
+  "file": "sounds/join.mp3",
+  "where": "screen",
+  "purpose": "A player joins the lobby (pitch varied in code).",
+  "seconds": 0.68,
+  "kb": 7.3,
+  "lufs_max": -21.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "join_b",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "roundwin": {
+  "file": "sounds/roundwin.mp3",
+  "where": "screen",
+  "purpose": "A round ends: the round results appear.",
+  "seconds": 2.91,
+  "kb": 29.1,
+  "lufs_max": -12.1,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "roundwin_b",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "buildup": {
+  "file": "sounds/buildup.mp3",
+  "where": "screen",
+  "purpose": "Under the face-down final cards; ends on the champion.",
+  "seconds": 3.8,
+  "kb": 37.8,
+  "lufs_max": -14.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "drumroll_c",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "flip": {
+  "file": "sounds/flip.mp3",
+  "where": "screen",
+  "purpose": "Third and second place turn over.",
+  "seconds": 2.08,
+  "kb": 20.9,
+  "lufs_max": -13.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "code",
+    "design": "flip_c",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "victory": {
+  "file": "sounds/victory.mp3",
+  "where": "both",
+  "purpose": "The champion (layered). Phones: the winner only.",
+  "seconds": 5.7,
+  "kb": 56.3,
+  "lufs_max": -10.4,
+  "layered": true,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 270466,
+    "name": "Jingle_Win_00.wav",
+    "creator": "LittleRobotSoundFactory",
+    "url": "https://freesound.org/people/LittleRobotSoundFactory/sounds/270466/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit_required": true
+   },
+   {
+    "type": "code",
+    "design": "champion_c",
+    "script": "tools/sound/generate.py"
+   }
+  ]
+ },
+ "defeat": {
+  "file": "sounds/defeat.mp3",
+  "where": "phone",
+  "purpose": "Final result for players outside the top three.",
+  "seconds": 1.38,
+  "kb": 14.1,
+  "lufs_max": -17.0,
+  "layered": false,
+  "sources": [
+   {
+    "type": "freesound",
+    "id": 350984,
+    "name": "Lose_C_03",
+    "creator": "cabled_mess",
+    "url": "https://freesound.org/people/cabled_mess/sounds/350984/",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "credit_required": false
+   }
+  ]
+ }
+}

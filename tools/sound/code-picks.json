@@ -1,0 +1,22 @@
+{
+ "picked": "2026-11-23",
+ "picks": {
+  "intro": "b",
+  "question": "a",
+  "tick": "a",
+  "tickfinal": "c",
+  "lockin": "b",
+  "timeup": "a",
+  "allin": "a",
+  "reveal": "b",
+  "correct": "a",
+  "wrong": "a",
+  "overtake": "b",
+  "whoosh": "a",
+  "join": "b",
+  "roundwin": "b",
+  "drumroll": "c",
+  "flip": "c",
+  "champion": "c"
+ }
+}

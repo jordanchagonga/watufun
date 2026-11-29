@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  WatuFun avatar template (see docs/AVATAR_SPEC.md).
+  Draw over the grey placeholder shapes inside each named group. Keep every group's ID.
+  Only the calm pose shows at first: turn the other versions on with the eye icon in Inkscape's
+  Objects panel (Object > Layers and Objects) to draw them.
+  The "guides" group shows the safe area and the face box; the game ignores it.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="400" height="400" viewBox="0 0 400 400">
+
+  <!-- Guides: leave in place; ignored by the game -->
+  <g id="guides" inkscape:label="guides (ignored by the game)" fill="none" stroke="#20cb6b" stroke-width="1.5" stroke-dasharray="6 5">
+    <rect x="40" y="20" width="320" height="380" />
+    <rect x="100" y="20" width="200" height="200" stroke="#ffd400" />
+    <text x="44" y="16" font-size="11" fill="#20cb6b" stroke="none" font-family="sans-serif">safe area: x 40–360, below y 20</text>
+    <text x="104" y="234" font-size="11" fill="#c9a800" stroke="none" font-family="sans-serif">face box: head + hair must fit here</text>
+  </g>
+
+  <!-- Optional light rim for dark-edged characters: a light copy of the outline, behind everything -->
+  <g id="rim" inkscape:label="rim (optional)"></g>
+
+  <g id="hair-back" inkscape:label="hair-back">
+    <ellipse cx="200" cy="122" rx="88" ry="96" fill="#6a6a72" stroke="#1b1b22" stroke-width="5" />
+  </g>
+
+  <g id="arm-l-down" inkscape:label="arm-l-down (screen left, down)">
+    <path d="M118 245 C100 262 92 322 96 400 L132 400 C130 332 136 282 148 258 Z" fill="#9a9aa3" stroke="#1b1b22" stroke-width="5" stroke-linejoin="round" />
+  </g>
+  <g id="arm-r-down" inkscape:label="arm-r-down (screen right, down)">
+    <path d="M282 245 C300 262 308 322 304 400 L268 400 C270 332 264 282 252 258 Z" fill="#9a9aa3" stroke="#1b1b22" stroke-width="5" stroke-linejoin="round" />
+  </g>
+
+  <g id="body" inkscape:label="body (neck, torso, clothes)">
+    <rect x="182" y="196" width="36" height="46" fill="#b9b9c0" stroke="#1b1b22" stroke-width="5" />
+    <path d="M118 252 Q200 226 282 252 L300 400 L100 400 Z" fill="#7d7d86" stroke="#1b1b22" stroke-width="5" stroke-linejoin="round" />
+  </g>
+
+  <g id="head" inkscape:label="head">
+    <g id="face" inkscape:label="face (skin, ears, nose)">
+      <ellipse cx="128" cy="132" rx="12" ry="18" fill="#b9b9c0" stroke="#1b1b22" stroke-width="5" />
+      <ellipse cx="272" cy="132" rx="12" ry="18" fill="#b9b9c0" stroke="#1b1b22" stroke-width="5" />
+      <ellipse cx="200" cy="126" rx="70" ry="82" fill="#b9b9c0" stroke="#1b1b22" stroke-width="5" />
+    </g>
+    <g id="eyes-neutral" inkscape:label="eyes-neutral">
+      <ellipse cx="174" cy="130" rx="8" ry="12" fill="#1b1b22" />
+      <ellipse cx="226" cy="130" rx="8" ry="12" fill="#1b1b22" />
+    </g>
+    <g id="eyes-happy" style="display:none" inkscape:label="eyes-happy" fill="none" stroke="#1b1b22" stroke-width="5" stroke-linecap="round">
+      <path d="M163 133 Q174 118 185 133" />
+      <path d="M215 133 Q226 118 237 133" />
+    </g>
+    <g id="eyes-sad" style="display:none" inkscape:label="eyes-sad" fill="none" stroke="#1b1b22" stroke-width="5" stroke-linecap="round">
+      <path d="M163 126 Q174 138 185 128" />
+      <path d="M215 128 Q226 138 237 126" />
+    </g>
+    <g id="mouth-neutral" inkscape:label="mouth-neutral" fill="none" stroke="#1b1b22" stroke-width="5" stroke-linecap="round">
+      <path d="M190 172 L210 172" />
+    </g>
+    <g id="mouth-happy" style="display:none" inkscape:label="mouth-happy" fill="none" stroke="#1b1b22" stroke-width="5" stroke-linecap="round">
+      <path d="M184 166 Q200 184 216 166" />
+    </g>
+    <g id="mouth-shout" style="display:none" inkscape:label="mouth-shout">
+      <ellipse cx="200" cy="174" rx="14" ry="13" fill="#5a1a22" stroke="#1b1b22" stroke-width="5" />
+    </g>
+    <g id="mouth-sad" style="display:none" inkscape:label="mouth-sad" fill="none" stroke="#1b1b22" stroke-width="5" stroke-linecap="round">
+      <path d="M186 178 Q200 165 214 178" />
+    </g>
+    <g id="hair" inkscape:label="hair (front)">
+      <path d="M128 112 Q138 38 200 36 Q262 38 272 112 Q244 78 214 86 Q206 70 196 88 Q160 76 128 112 Z" fill="#6a6a72" stroke="#1b1b22" stroke-width="5" stroke-linejoin="round" />
+    </g>
+    <g id="extra-blush" style="display:none" inkscape:label="extra-blush (optional)" fill="#ff9aa8" opacity="0.7">
+      <ellipse cx="160" cy="152" rx="12" ry="6" />
+      <ellipse cx="240" cy="152" rx="12" ry="6" />
+    </g>
+    <g id="extra-sweat" style="display:none" inkscape:label="extra-sweat (optional)">
+      <path d="M268 86 Q278 104 268 112 Q258 104 268 86 Z" fill="#9fd8ff" stroke="#1b1b22" stroke-width="4" />
+    </g>
+  </g>
+
+  <g id="arm-l-up" style="display:none" inkscape:label="arm-l-up (screen left, raised)">
+    <path d="M140 258 C112 222 88 152 80 72 L112 66 C120 140 142 206 162 246 Z" fill="#9a9aa3" stroke="#1b1b22" stroke-width="5" stroke-linejoin="round" />
+  </g>
+  <g id="arm-r-up" style="display:none" inkscape:label="arm-r-up (screen right, raised)">
+    <path d="M260 258 C288 222 312 152 320 72 L288 66 C280 140 258 206 238 246 Z" fill="#9a9aa3" stroke="#1b1b22" stroke-width="5" stroke-linejoin="round" />
+  </g>
+
+  <!-- Pivots: move onto the neck base and the two shoulder joints; hidden in the game -->
+  <circle id="pivot-head" inkscape:label="pivot-head (neck base)" cx="200" cy="214" r="4" fill="#ff00aa" />
+  <circle id="pivot-arm-l" inkscape:label="pivot-arm-l (left shoulder)" cx="130" cy="254" r="4" fill="#ff00aa" />
+  <circle id="pivot-arm-r" inkscape:label="pivot-arm-r (right shoulder)" cx="270" cy="254" r="4" fill="#ff00aa" />
+</svg>
